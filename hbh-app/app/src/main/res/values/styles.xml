@@ -1,8 +1,0 @@
-<resources>
-    <style name="Tema" parent="android:Theme.Material.Light.NoActionBar">
-        <item name="android:windowBackground">@drawable/splash</item>
-        <item name="android:statusBarColor">@color/gelap</item>
-        <item name="android:navigationBarColor">@color/gelap</item>
-        <item name="android:colorAccent">#1E90FF</item>
-    </style>
-</resources>
